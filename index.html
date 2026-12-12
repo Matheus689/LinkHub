@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Links da equipe</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="avatar" aria-hidden="true">LE</div>
+    <h1>Links da equipe</h1>
+    <p>Tudo o que a equipe precisa abrir, em um só lugar.</p>
+  </header>
+  <button class="primary" id="novo">Adicionar link</button>
+  <input id="busca" type="search" placeholder="Buscar link" aria-label="Buscar link">
+  <div class="chips" id="chips"></div>
+  <p class="note" id="status" role="status"></p>
+  <ul id="lista"></ul>
+  <div class="row2" id="salvar" hidden>
+    <p class="note">Essas mudanças estão só neste navegador. Copie a lista e envie para quem cuida da página.</p>
+    <button class="primary" id="copiarLista">Copiar lista de links</button>
+    <textarea id="saida" rows="6" readonly hidden></textarea>
+    <button class="text" id="descartar">Descartar mudanças</button>
+  </div>
+</main>
+<div id="aviso" role="status" hidden></div>
+
+<dialog id="dlgSenha">
+  <form id="fSenha">
+    <h2 id="tituloSenha">Senha</h2>
+    <label for="senha">Digite a senha</label>
+    <span class="campo">
+      <input id="senha" type="password" autocomplete="off">
+      <button type="button" class="olho" id="olho" aria-label="Mostrar senha" aria-pressed="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.600-7 10-7 10 7 10 7-3.600 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
+    </span>
+    <p class="err" id="erroSenha" role="alert" hidden></p>
+    <div class="row"><button type="button" class="text" data-close>Cancelar</button><button type="button" class="primary" id="confirmarSenha">Entrar</button></div>
+  </form>
+</dialog>
+<dialog id="dlgLink">
+  <form id="fLink">
+    <h2 id="tituloLink">Adicionar link</h2>
+    <label>Endereço<input id="url" required placeholder="https://…"></label>
+    <label>Título<input id="titulo" required maxlength="100"></label>
+    <label>Categoria (opcional)<input id="categoria" maxlength="30"></label>
+    <p class="err" id="erroLink" role="alert" hidden></p>
+    <div class="row"><button type="button" class="text" data-close>Cancelar</button><button type="button" class="primary" id="salvarLink">Adicionar</button></div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
