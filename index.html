@@ -53,6 +53,8 @@ img.avatar{width:112px;height:112px;object-fit:cover}
 .olho{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;padding:8px;display:grid;color:var(--muted)}
 .olho[aria-pressed="true"]{color:var(--accent)}
 #aviso{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;font-weight:700;white-space:nowrap}
+/* Imagem de fundo com 30% de visibilidade */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("tyla-1.jpg") center/cover no-repeat;opacity:.3;pointer-events:none}
 </style>
 </head>
 <body>
