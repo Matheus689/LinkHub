@@ -55,6 +55,7 @@ img.avatar{width:112px;height:112px;object-fit:cover}
 #aviso{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;font-weight:700;white-space:nowrap}
 /* Imagem de fundo com 30% de visibilidade */
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("tyla-1.jpg") center/cover no-repeat;opacity:.3;pointer-events:none}
+footer{text-align:center;color:var(--muted);padding-bottom:24px}
 </style>
 </head>
 <body>
@@ -248,12 +249,6 @@ document.querySelectorAll("[data-close]").forEach(b => b.onclick = () => b.close
 $("busca").oninput = render;
 render();
 </script>
+<footer>By Anjo camomila. Copyright © 2026</footer>
 </body>
-  <pff>By Anjo camomila. copyright © 2026</p>
-  <style>
-    pff {
-      text-align: center;
-      padding: 800px;
-    }
-  </style>
 </html>
